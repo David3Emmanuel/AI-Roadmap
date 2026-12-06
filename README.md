@@ -13,7 +13,7 @@ See the plan below
 
 | Cycle | Topic                  | Status      |
 | ----- | ---------------------- | ----------- |
-| 0     | Backpropagation & MLPs | In Progress |
+| 0     | Backpropagation & MLPs | Implemented |
 
 ## The Plan
 
